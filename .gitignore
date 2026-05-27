@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+.env
+venv/
+.env.*
+
+# Django
+media/
+staticfiles/
+
+# Node
+node_modules/
+dist/
+build/
+
+# VSCode / Cursor
+.vscode/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PostgreSQL dumps
+*.sql
+
+# Coverage
+.coverage
+htmlcov/
+
+# Pytest
+.pytest_cache/
+
+# Migrations cache
+*.pyc
+
+# Secrets
+secrets/
+
+.vite/
